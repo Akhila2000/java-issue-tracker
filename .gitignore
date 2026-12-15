@@ -1,0 +1,16 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java compiled files
+*.class
+out/
+
+# Maven build files
+target/
+
+# Logs
+*.log
+
+# Environment variables
+.env
